@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiangucchi | Bazar Sostenible y Creativo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Definición de la paleta de colores de Tiangucchi V4 (Vibrante) */
+        :root {
+            --color-magenta-vibrante: #F954ED;
+            --color-verde-neon: #BAD72A;
+            --color-lila-brillante: #C78EFE;
+            --color-amarillo-brillante: #FFD320;
+            --color-cian-electrico: #17C5FD;
+            --color-naranja-quemado: #EB722A;
+
+            /* Colores de uso general para armonía */
+            --color-fondo-claro: #F8F8F8; /* Un blanco suave para el fondo general */
+            --color-fondo-intermedio: #EAEAEA; /* Un gris muy claro para diferenciar secciones */
+            --color-texto-oscuro: #2A2A2A; /* Un gris muy oscuro para legibilidad */
+        }
+        .font-title { font-family: 'Abril Fatface', serif; }
+        .font-body { font-family: 'Inter', sans-serif; }
+        
+        /* Clases Tailwind personalizadas con la nueva paleta */
+        .bg-magenta { background-color: var(--color-magenta-vibrante); }
+        .text-magenta { color: var(--color-magenta-vibrante); }
+        .bg-verde-neon { background-color: var(--color-verde-neon); }
+        .text-verde-neon { color: var(--color-verde-neon); }
+        .bg-lila-brillante { background-color: var(--color-lila-brillante); }
+        .text-lila-brillante { color: var(--color-lila-brillante); }
+        .bg-amarillo-brillante { background-color: var(--color-amarillo-brillante); }
+        .text-amarillo-brillante { color: var(--color-amarillo-brillante); }
+        .bg-cian-electrico { background-color: var(--color-cian-electrico); }
+        .text-cian-electrico { color: var(--color-cian-electrico); }
+        .bg-naranja-quemado { background-color: var(--color-naranja-quemado); }
+        .text-naranja-quemado { color: var(--color-naranja-quemado); }
+
+        .bg-fondo-claro { background-color: var(--color-fondo-claro); }
+        .bg-fondo-intermedio { background-color: var(--color-fondo-intermedio); }
+        .text-texto-oscuro { color: var(--color-texto-oscuro); }
+
+        /* Estilo para sombras y hover (más sutil) */
+        .card-shadow { box-shadow: 4px 4px 0 0 rgba(0,0,0,0.1); } /* Sombra más suave */
+        .hover-lift:hover { transform: translateY(-3px); box-shadow: 6px 6px 0 0 rgba(0,0,0,0.15); transition: all 0.2s ease-out; }
+
+        /* Eliminar estilos superpuestos en el hero */
+        .hero-section {
+            background-color: var(--color-lila-brillante); /* Fondo principal del hero, sin imagen ni overlay */
+        }
+    </style>
+</head>
+<body class="font-body bg-fondo-claro text-texto-oscuro">
+
+    <header class="sticky top-0 z-50 bg-fondo-claro shadow-sm border-b border-gray-200">
+        <div class="container mx-auto p-4 flex justify-between items-center">
+            <h1 class="font-title text-3xl font-extrabold text-magenta">TIANGUCCHI</h1>
+            <nav class="hidden md:flex space-x-6 text-sm font-semibold">
+                <a href="#manifiesto" class="text-texto-oscuro hover:text-lila-brillante">Manifiesto</a>
+                <a href="#galeria" class="text-texto-oscuro hover:text-lila-brillante">Galería</a>
+                <a href="#comunidad" class="text-texto-oscuro hover:text-lila-brillante">Comunidad</a>
+                <a href="#contacto" class="text-texto-oscuro hover:text-lila-brillante">Contacto</a>
+            </nav>
+            <button class="md:hidden text-lg text-texto-oscuro">☰</button>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section min-h-[50vh] flex flex-col justify-center items-center p-6 text-center">
+        <div class="p-4 max-w-3xl">
+            <h2 class="font-title text-4xl sm:text-5xl font-extrabold text-texto-oscuro leading-tight mb-3">
+                Tu Estilo Único Empieza Aquí.
+            </h2>
+            <p class="text-texto-oscuro text-lg mb-6">Moda de segunda mano con propósito cultural y local.</p>
+            <a href="#galeria" class="inline-block bg-magenta text-white font-bold py-2 px-6 rounded-lg hover:bg-naranja-quemado transition duration-300">
+                Ver Looks
+            </a>
+        </div>
+    </section>
+
+    <section id="manifiesto" class="py-16 px-6 container mx-auto bg-fondo-claro">
+        <h3 class="font-title text-4xl text-lila-brillante mb-8 text-center border-b-4 border-verde-neon pb-2">Nuestra Esencia: Moda Consciente</h3>
+        <div class="md:grid md:grid-cols-2 md:gap-12 items-start">
+            <div>
+                <p class="text-texto-oscuro text-lg mb-4 leading-relaxed">
+                    Tiangucchi nace en Xalapa con la misión de ser un santuario para la moda vintage y sostenible. No vendemos solo ropa; promovemos una filosofía de consumo responsable y apoyamos a la comunidad creativa local.
+                </p>
+                <div class="space-y-4 pt-4"> 
+                    <p class="font-semibold text-verde-neon">El valor de lo único:</p>
+                    <ul class="space-y-2 text-texto-oscuro list-disc list-inside ml-4 marker:text-amarillo-brillante">
+                        <li>Encuentra piezas que nadie más tendrá.</li>
+                        <li>Apoya el movimiento local y ecológico.</li>
+                        <li>Un ambiente de "buena vibra" y trato personalizado.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hidden md:block mt-8 md:mt-0">
+                <img src="https://placehold.co/600x400/BAD72A/2A2A2A?text=TIENDA+Y+AMBIENTE" alt="Ambiente de la tienda Tiangucchi" class="w-full h-auto rounded-xl shadow-xl border-4 border-magenta">
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="py-16 px-6 bg-fondo-intermedio text-texto-oscuro">
+        <div class="container mx-auto">
+            <h3 class="font-title text-4xl text-naranja-quemado mb-10 text-center border-b-4 border-cian-electrico pb-2">Looks Destacados del Mes</h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden card-shadow hover-lift cursor-pointer border-2 border-amarillo-brillante">
+                    <img src="https://placehold.co/600x450/F954ED/FFFFFF?text=DENIM+COOL" alt="Chaleco de Mezclilla Vintage" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs font-semibold text-white bg-verde-neon px-2 py-0.5 rounded-full mb-2 inline-block">VINTAGE CLAVE</span>
+                        <h4 class="font-title text-2xl mb-2 text-magenta">Chaleco Bordado "DIY"</h4>
+                        <p class="text-sm text-texto-oscuro">Una pieza de colección con detalles únicos, perfecta para personalizar.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden card-shadow hover-lift cursor-pointer border-2 border-amarillo-brillante">
+                    <img src="https://placehold.co/600x450/C78EFE/FFFFFF?text=ESTILO+ALTERNATIVA" alt="Falda Alternativa y Botas" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs font-semibold text-white bg-lila-brillante px-2 py-0.5 rounded-full mb-2 inline-block">LOOK ALTERNATIVO</span>
+                        <h4 class="font-title text-2xl mb-2 text-lila-brillante">Set Falda Plisada + Botas</h4>
+                        <p class="text-sm text-texto-oscuro">Combina lo clásico y lo moderno para un look "aesthetic" inigualable.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden card-shadow hover-lift cursor-pointer border-2 border-amarillo-brillante">
+                    <img src="https://placehold.co/600x450/17C5FD/FFFFFF?text=CROP+TOP+RETRO" alt="Crop Top Retro" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs font-semibold text-white bg-cian-electrico px-2 py-0.5 rounded-full mb-2 inline-block">RETRO '90S</span>
+                        <h4 class="font-title text-2xl mb-2 text-cian-electrico">Crop Top "Space Jam"</h4>
+                        <p class="text-sm text-texto-oscuro">Un corte atemporal con un estampado que te lleva directo a los noventa.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="#contacto" class="inline-block bg-naranja-quemado text-white font-bold py-3 px-8 rounded-lg hover:bg-magenta transition duration-300">
+                    Ven por tu pieza (Ubicación)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="comunidad" class="py-16 px-6 container mx-auto bg-fondo-claro">
+        <h3 class="font-title text-4xl text-magenta mb-8 text-center border-b-4 border-amarillo-brillante pb-2">Comunidad y Cultura</h3>
+        <p class="text-texto-oscuro text-center mb-10">Tu fuente de inspiración y conexión local. Somos más que moda.</p>
+
+        <div class="space-y-12">
+            <div class="bg-white rounded-xl shadow-lg p-5 hover-lift border border-gray-200">
+                <span class="text-xs font-bold text-white bg-lila-brillante py-1 px-3 rounded-full inline-block mb-3">COLABORACIÓN</span>
+                <img src="https://placehold.co/600x350/FFD320/2A2A2A?text=ARTE+LOCAL" alt="Colaboración con Artista Local" class="w-full h-auto rounded-lg mb-4">
+                <h4 class="font-title text-3xl mb-2 text-texto-oscuro">Hablamos con [Nombre de Artista Local]</h4>
+                <p class="text-gray-600 mb-4">Conoce a l@s creativ@s que están redefiniendo el arte en Xalapa.</p>
+                <a href="#" class="text-verde-neon font-semibold hover:text-naranja-quemado transition duration-200">Leer Post Completo →</a>
+            </div>
+
+            <div class="bg-verde-neon text-center text-texto-oscuro p-6 rounded-xl border-4 border-amarillo-brillante">
+                <h4 class="font-title text-3xl text-texto-oscuro mb-3">#Tiangucchi: Tu Estilo</h4>
+                <p class="text-texto-oscuro mb-6">¿Lista para compartir tu look? Usa nuestro hashtag en Instagram y TikTok.</p>
+                <a href="#" class="inline-block bg-magenta text-white font-bold py-3 px-8 rounded-lg hover:bg-cian-electrico transition duration-300">
+                    Comparte tu Estilo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-16 px-6 bg-fondo-intermedio">
+        <div class="container mx-auto">
+            <h3 class="font-title text-4xl text-cian-electrico mb-10 text-center border-b-4 border-magenta pb-2">¿Dónde Encontrarnos?</h3>
+            <div class="bg-white p-6 rounded-xl shadow-2xl border-4 border-naranja-quemado">
+                <div class="md:grid md:grid-cols-2 md:gap-8">
+                    <div class="mb-6 md:mb-0">
+                        <h4 class="font-title text-2xl mb-3 text-texto-oscuro">Ubicación y Horarios</h4>
+                        <div class="w-full h-48 bg-gray-200 rounded-lg flex items-center justify-center text-gray-500 font-body border-2 border-lila-brillante">
+                            Mapa Interactivo Xalapa
+                        </div>
+                        <p class="text-sm text-gray-600 mt-3">Calle [Dirección], Colonia [Colonia], Xalapa, Ver.</p>
+                        <p class="text-lg font-extrabold text-magenta mt-2">Lun-Sáb | 11:00 AM - 8:00 PM</p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-title text-2xl mb-3 text-texto-oscuro">Conexión Digital</h4>
+                        <div class="space-y-4">
+                            <a href="https://wa.me/521XXXXXXXXX" class="flex items-center space-x-3 text-lg text-texto-oscuro font-semibold hover:text-verde-neon transition duration-200">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 fill-verde-neon" viewBox="0 0 448 512"><path d="M380.9 283.3c-7.9-3.4-40.4 12.5-40.4 12.5-12.2-5.7-27.4-12-42.2-16.1-23.3-6.4-42.3-17.7-48.4-20.9-3.1-1.6-6.4-2.8-9.8-3.4-12-2.1-22.9 6-27.7 13.5-3.5 5.4-8.7 11.2-15 11.2-4.1 0-11.2-2.9-20.4-7-15.3-6.9-31.9-18.4-43.1-34.7-11.1-16.2-18.5-33.8-22.1-40.9-3.7-7.2-.1-11.2 2.6-13.8 2.6-2.5 5.8-5.3 8.8-8.1 3.2-2.8 6.5-5.9 8.9-8.5 2.5-2.5 4-5.2 5.1-6.9 1.4-2.3 2.5-4.5 3.1-6.2 1.3-3.9.7-7.9-2.1-12.7-2.8-4.8-12.6-30.2-16.1-38.3-3.6-8.2-7.1-9.9-11.2-10.1-4.1-.2-7.8-.2-11.2 0-3.4.2-8.6 1.7-13 7.8-4.4 6.1-10.7 15.3-10.7 35.5 0 20.2 10.9 39.4 15.6 45.4 4.7 6 22.8 35 55 49.3 32.2 14.4 57.7 20 68.3 18.5 10.6-1.5 21.8-10.5 24.8-17.9 3.2-7.4 3.2-13.7 2.2-17.9-.9-4.2-3.4-6.6-6.8-8.1zM224 448L224 448c-98.8 0-179.2-80.4-179.2-179.2V179.2C44.8 80.4 125.2 0 224 0s179.2 80.4 179.2 179.2v89.6C403.2 367.6 322.8 448 224 448zM224 32c-80.1 0-145.2 65.1-145.2 145.2v89.6c0 80.1 65.1 145.2 145.2 145.2s145.2-65.1 145.2-145.2V179.2C369.2 97.1 304.1 32 224 32z"/></svg>
+                                <span>WhatsApp (Consultas Rápidas)</span>
+                            </a>
+                            <a href="#" class="flex items-center space-x-3 text-lg text-texto-oscuro font-semibold hover:text-verde-neon transition duration-200">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 fill-verde-neon" viewBox="0 0 448 512"><path d="M224.1 113.6c-24.1 0-38.6 5.8-47.3 11.2-8.9 5.4-15.6 12.8-21.6 20.9-6.3 8.3-11.3 17.5-16.7 27.6-5.8 10.3-9.5 21.7-12.7 33.7-3.6 12.7-4.4 26.1-4.4 39.5s.8 26.8 4.4 39.5c3.2 12 6.9 23.4 12.7 33.7 5.4 10.1 10.4 19.3 16.7 27.6 6 8.1 12.7 15.5 21.6 20.9 8.7 5.4 23.2 11.2 47.3 11.2 24.1 0 38.6-5.8 47.3-11.2 8.9-5.4 15.6-12.8 21.6-20.9 6.3-8.3 11.3-17.5 16.7-27.6 5.8-10.3 9.5-21.7 12.7-33.7-5.4-10.1-10.4-19.3-16.7-27.6-6-8.1-12.7-15.5-21.6-20.9-8.7-5.4-23.2-11.2-47.3-11.2zM224.1 319.4c-52.9 0-95.3-42.4-95.3-95.3s42.4-95.3 95.3-95.3 95.3 42.4 95.3 95.3-42.4 95.3-95.3 95.3zm95.3-95.3c0-52.5-42.8-95.3-95.3-95.3s-95.3 42.8-95.3 95.3 42.8 95.3 95.3 95.3 95.3-42.8 95.3-95.3zm-67.9-106.3c-15.2 0-27.6 12.4-27.6 27.6s12.4 27.6 27.6 27.6 27.6-12.4 27.6-27.6-12.4-27.6-27.6-27.6zM224 480c-26.7 0-52.3-3.6-76.8-10.9s-48.4-17.7-69.9-33.3c-21.4-15.6-38.6-35.3-51.4-58.4C14.7 353.4 8 327.9 8 300.8c0-27.1 6.7-52.6 20.3-77s32.6-46.7 57.3-64.8c24.7-18.1 53.6-30.9 84.7-37.4 31.1-6.5 63.8-9.8 96.9-9.8 33.1 0 65.8 3.3 96.9 9.8 31.1 6.5 60 19.3 84.7 37.4 24.7 18.1 46 40.4 57.3 64.8 13.6 24.4 20.3 49.9 20.3 77s-6.7 52.6-20.3 77c-13.6 24.4-32.2 46.7-57.3 64.8-25.1 18.1-54 30.9-84.7 37.4-31.1 6.5-63.8 9.8-96.9 9.8zM224 448c80 0 148-28 196.8-84s74.7-128 74.7-200.5c0-26.7-3.6-52.3-10.9-76.8s-17.7-48.4-33.3-69.9c-15.6-21.4-35.3-38.6-58.4-51.4C353.4 14.7 327.9 8 300.8 8c-27.1 0-52.6 6.7-77 20.3s-46.7 32.6-64.8 57.3c-18.1 24.7-30.9 53.6-37.4 84.7-6.5 31.1-9.8 63.8-9.8 96.9 0 33.1 3.3 65.8 9.8 96.9 6.5 31.1 19.3 60 37.4 84.7 18.1 24.7 40.4 46 64.8 57.3 24.4 13.6 49.9 20.3 77 20.3z"/></svg>
+                                <span>Instagram (Síguenos)</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-texto-oscuro text-gray-400 text-center p-6 text-sm">
+        <p>TIANGUCCHI: Bazar Local de Moda y Arte | Xalapa, Ver. &copy; 2024</p>
+        <p class="mt-2 text-xs text-amarillo-brillante font-bold">Moda Sostenible. ¡Buena Vibra Siempre!</p>
+    </footer>
+
+</body>
+</html>
